@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Сайт скретчера el_probema228</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+
+<div style="background-image: url('img_background.jpg');">
+
+<h1><em> Привет! Я <a href="https://scratch.mit.edu/users/el_problema228/">el_problema228</a> и это мой сайт </em></h1>
+
+<p style="color:red;"><b>Надеюсь, он тебе понравится!</b></p>
+
+<p>&#128512;</p>
+<h1><i>Я есть в:</i></h1>
+
+<p style="background-color:Orange;"><b><a href="https://scratch.mit.edu/users/el_problema228/">Scratch</a></b></p>
+<p style="background-color:Navy;"><b><a href="https://rutube.ru/channel/44075089/videos/">Rutube</a></b></p>
+<p style="background-color:DodgerBlue;"><b><a href="https://t.me/el_problemascratcher">Telegram</a></b></p>
+<p style="background-color:Black;"><b><a href="https://github.com/ScratchMan-rus">GitHub</a></b></p>
+
+<h1><i>А самая лучшая (по моему мнению) моя игра находится <a href="<a href="https://scratch.mit.edu/projects/1054222407">здесь</a></i></h1>
+
+<h1 style="background-color:Tomato;">А <mark>ПОКА ЧТО</mark> на этом всё, удачи!</h1>
+
+</body>
+</html>
